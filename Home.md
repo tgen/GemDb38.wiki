@@ -11,6 +11,7 @@ You can point to my current $PERL5LIB, or copy these to your directory:
 
 ## Commands:
 
+I currently run this on the 'diva' server (diva.tgen.org).  The databases are located on labdb01.tgen.org
 ### To run GemDb38 - 
 `/usr/bin/perl5.16.3 /labs/ngd-data/prodCentralDB/GemDb38/GemDb38.PROD.pl`
 
