@@ -1,4 +1,4 @@
-Welcome to the GemDb38 wiki!
+# GemDb38 wiki
 
 
 There are additional required resources here, which are too large to upload to git:
@@ -9,9 +9,9 @@ You can point to my current $PERL5LIB, or copy these to your directory:
 `export PERL5LIB=/home/tizatt/perl5/lib/perl5:/labs/ngd-data/prodCentralDB/GemDb/BuildAnnotationDb/lib:/labs/byron/tizatt/pgx/vcftools/share/perl5`
 
 
-Commands:
+## Commands:
 
-To run GemDb38 - 
+### To run GemDb38 - 
 `/usr/bin/perl5.16.3 /labs/ngd-data/prodCentralDB/GemDb38/GemDb38.PROD.pl`
 This will run the program in the foreground and output log files to the default log directory.
 To run in the background either use nohup, or 'ctrl-z' and 'bg;disown.
