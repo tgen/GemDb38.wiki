@@ -19,7 +19,8 @@ To run in the background either use nohup, or 'ctrl-z' and 'bg;disown.
 
 The runDir folder will inform whether there is an error with files that were inserted.  You will see a *.TOCLEAN file.
 If this is the case run the following:
-pkill GemDb38; /usr/bin/perl5.16.3 /labs/ngd-data/prodCentralDB/GemDb38/GemDb38.PROD.pl clean=1`
+
+`pkill GemDb38; /usr/bin/perl5.16.3 /labs/ngd-data/prodCentralDB/GemDb38/GemDb38.PROD.pl clean=1`
        
 Seeing a PROD.old.log file in the log directory will confirm that your files were inserted correctly.  You can doublecheck the database (see the GemDb38.PROD.conf.pm for which mongo port to connect to)
       
